@@ -1,0 +1,200 @@
+Jun 18 14:10:38 server sshd[21445]: Failed password for ubuntu from 10.0.0.12 port 62527 ssh2
+Jun 18 14:20:35 server sshd[46904]: Accepted publickey for root from 10.0.0.12 port 12435 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:09:34 server sshd[97580]: Accepted publickey for ubuntu from 192.168.1.55 port 21106 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 13:58:09 server sshd[11794]: Invalid user guest from 10.0.0.12 port 42092
+Jun 18 14:02:58 server sshd[19861]: pam_unix(sshd:session): session opened for user ubuntu(uid=0) by (uid=0)
+Jun 18 13:53:54 server sshd[12400]: Connection closed by authenticating user admin 192.168.1.55 port 43626 [preauth]
+Jun 18 14:09:58 server sshd[59185]: Accepted publickey for oracle from 192.168.1.55 port 19617 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 13:54:22 server sshd[35539]: Accepted publickey for nobody from 10.0.0.12 port 64316 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 13:54:55 server sshd[13986]: Received disconnect from 10.0.0.50 port 56971:11: Bye Bye [preauth]
+Jun 18 14:10:22 server sshd[29296]: Failed password for user from 10.0.0.50 port 40327 ssh2
+Jun 18 14:13:51 server sshd[83961]: Failed password for test from 192.168.1.55 port 60382 ssh2
+Jun 18 14:20:18 server sshd[85334]: Accepted publickey for root from 10.0.0.12 port 61333 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:09:48 server sshd[47359]: Invalid user guest from 172.16.0.5 port 40816
+Jun 18 13:54:02 server sshd[45865]: Connection closed by authenticating user test 10.0.0.12 port 16665 [preauth]
+Jun 18 14:18:13 server sshd[48575]: Failed password for user from 10.0.0.50 port 62322 ssh2
+Jun 18 13:54:37 server sshd[36349]: pam_unix(sshd:session): session opened for user user(uid=0) by (uid=0)
+Jun 18 14:03:02 server sshd[10948]: Invalid user admin from 203.0.113.45 port 32434
+Jun 18 14:17:27 server sshd[22815]: Failed password for postgres from 203.0.113.45 port 60714 ssh2
+Jun 18 14:04:31 server sshd[4860]: Failed password for postgres from 10.0.0.12 port 42281 ssh2
+Jun 18 14:23:26 server sshd[8698]: Accepted publickey for postgres from 127.0.0.1 port 14660 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 13:55:40 server sshd[96653]: Failed password for user from 10.0.0.12 port 18668 ssh2
+Jun 18 13:55:27 server sshd[39222]: Accepted publickey for ubuntu from 192.168.1.55 port 38767 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:03:56 server sshd[9599]: Invalid user oracle from 192.168.1.55 port 57938
+Jun 18 14:02:29 server sshd[51023]: Received disconnect from 172.16.0.5 port 21301:11: Bye Bye [preauth]
+Jun 18 14:05:18 server sshd[23184]: pam_unix(sshd:session): session opened for user admin(uid=0) by (uid=0)
+Jun 18 14:18:39 server sshd[32383]: Invalid user guest from 10.0.0.50 port 12444
+Jun 18 14:21:23 server sshd[75796]: Failed password for ubuntu from 192.168.1.55 port 33800 ssh2
+Jun 18 13:54:22 server sshd[83507]: pam_unix(sshd:session): session opened for user oracle(uid=0) by (uid=0)
+Jun 18 14:16:33 server sshd[13416]: pam_unix(sshd:session): session opened for user nobody(uid=0) by (uid=0)
+Jun 18 14:01:32 server sshd[53103]: Accepted publickey for nobody from 172.16.0.5 port 31419 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:16:52 server sshd[77562]: Connection closed by authenticating user root 10.0.0.12 port 23705 [preauth]
+Jun 18 14:06:47 server sshd[40344]: Invalid user admin from 192.168.1.55 port 63036
+Jun 18 13:54:52 server sshd[32472]: pam_unix(sshd:session): session opened for user guest(uid=0) by (uid=0)
+Jun 18 13:59:54 server sshd[20845]: Received disconnect from 10.0.0.12 port 23930:11: Bye Bye [preauth]
+Jun 18 14:02:33 server sshd[60308]: Received disconnect from 10.0.0.12 port 34188:11: Bye Bye [preauth]
+Jun 18 13:56:49 server sshd[14454]: Accepted publickey for root from 172.16.0.5 port 63849 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:04:50 server sshd[46510]: Failed password for guest from 192.168.1.55 port 60747 ssh2
+Jun 18 14:20:44 server sshd[40132]: Invalid user user from 10.0.0.12 port 30466
+Jun 18 14:00:09 server sshd[3118]: Accepted publickey for nobody from 10.0.0.50 port 32778 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:03:54 server sshd[44335]: Failed password for nobody from 192.168.1.55 port 10536 ssh2
+Jun 18 14:19:11 server sshd[27837]: Accepted publickey for test from 192.168.1.55 port 14647 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:04:26 server sshd[86022]: Received disconnect from 10.0.0.50 port 54815:11: Bye Bye [preauth]
+Jun 18 14:09:44 server sshd[46909]: Received disconnect from 10.0.0.12 port 55052:11: Bye Bye [preauth]
+Jun 18 14:16:08 server sshd[57897]: Connection closed by authenticating user guest 127.0.0.1 port 35937 [preauth]
+Jun 18 14:18:02 server sshd[88410]: Invalid user nobody from 192.168.1.55 port 16682
+Jun 18 14:03:26 server sshd[38791]: Connection closed by authenticating user postgres 203.0.113.45 port 39771 [preauth]
+Jun 18 14:22:25 server sshd[54309]: Failed password for postgres from 10.0.0.12 port 50325 ssh2
+Jun 18 14:22:39 server sshd[49829]: Received disconnect from 203.0.113.45 port 60086:11: Bye Bye [preauth]
+Jun 18 14:20:07 server sshd[93644]: pam_unix(sshd:session): session opened for user oracle(uid=0) by (uid=0)
+Jun 18 14:16:54 server sshd[84700]: Failed password for oracle from 172.16.0.5 port 35480 ssh2
+Jun 18 14:06:42 server sshd[92610]: Invalid user guest from 127.0.0.1 port 39256
+Jun 18 14:23:08 server sshd[1995]: Failed password for postgres from 192.168.1.55 port 60155 ssh2
+Jun 18 14:11:07 server sshd[89964]: pam_unix(sshd:session): session opened for user guest(uid=0) by (uid=0)
+Jun 18 14:10:36 server sshd[71033]: Accepted publickey for oracle from 192.168.1.55 port 38866 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:10:32 server sshd[96373]: Failed password for postgres from 172.16.0.5 port 63421 ssh2
+Jun 18 13:53:09 server sshd[46996]: Connection closed by authenticating user postgres 127.0.0.1 port 53865 [preauth]
+Jun 18 14:02:50 server sshd[40500]: Accepted publickey for root from 203.0.113.45 port 14382 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:00:55 server sshd[66253]: Failed password for oracle from 192.168.1.55 port 39098 ssh2
+Jun 18 14:17:23 server sshd[60560]: Invalid user test from 10.0.0.12 port 51154
+Jun 18 14:07:42 server sshd[86759]: Invalid user nobody from 192.168.1.55 port 37200
+Jun 18 14:19:56 server sshd[78140]: Accepted publickey for oracle from 192.168.1.55 port 52810 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:05:43 server sshd[37767]: Invalid user admin from 203.0.113.45 port 38077
+Jun 18 14:17:04 server sshd[88257]: Accepted publickey for postgres from 10.0.0.12 port 12121 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:04:50 server sshd[19164]: Failed password for test from 10.0.0.12 port 48091 ssh2
+Jun 18 14:11:08 server sshd[9384]: Disconnected from 10.0.0.50 port 51859 [preauth]
+Jun 18 14:04:27 server sshd[38850]: Invalid user oracle from 10.0.0.12 port 13352
+Jun 18 14:02:00 server sshd[86032]: pam_unix(sshd:session): session opened for user guest(uid=0) by (uid=0)
+Jun 18 13:56:41 server sshd[15960]: Accepted publickey for root from 192.168.1.55 port 27464 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:20:45 server sshd[37738]: Connection closed by authenticating user oracle 10.0.0.12 port 63156 [preauth]
+Jun 18 14:22:45 server sshd[21971]: Failed password for test from 10.0.0.12 port 30063 ssh2
+Jun 18 14:06:22 server sshd[9463]: Invalid user postgres from 192.168.1.55 port 15892
+Jun 18 14:21:24 server sshd[74162]: Connection closed by authenticating user guest 192.168.1.55 port 42449 [preauth]
+Jun 18 14:20:41 server sshd[36108]: Failed password for user from 192.168.1.55 port 62363 ssh2
+Jun 18 14:09:40 server sshd[47104]: Accepted publickey for test from 192.168.1.55 port 24599 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:11:37 server sshd[31531]: Received disconnect from 10.0.0.12 port 33757:11: Bye Bye [preauth]
+Jun 18 14:02:28 server sshd[41261]: Failed password for root from 10.0.0.50 port 54671 ssh2
+Jun 18 14:05:19 server sshd[73349]: Failed password for nobody from 192.168.1.55 port 28484 ssh2
+Jun 18 14:01:11 server sshd[82708]: Failed password for test from 192.168.1.55 port 26230 ssh2
+Jun 18 14:15:21 server sshd[50927]: Accepted publickey for root from 127.0.0.1 port 21759 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:23:01 server sshd[3070]: Received disconnect from 192.168.1.55 port 55596:11: Bye Bye [preauth]
+Jun 18 14:20:48 server sshd[16559]: Accepted publickey for ubuntu from 10.0.0.12 port 13624 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:22:22 server sshd[31885]: Accepted publickey for ubuntu from 192.168.1.55 port 48003 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:05:55 server sshd[80021]: pam_unix(sshd:session): session opened for user oracle(uid=0) by (uid=0)
+Jun 18 14:16:08 server sshd[40861]: Invalid user postgres from 192.168.1.55 port 34970
+Jun 18 14:21:03 server sshd[37135]: Invalid user user from 172.16.0.5 port 29581
+Jun 18 14:17:13 server sshd[11828]: Disconnected from 10.0.0.50 port 21583 [preauth]
+Jun 18 14:04:24 server sshd[43364]: Failed password for guest from 10.0.0.50 port 18482 ssh2
+Jun 18 13:56:18 server sshd[35185]: Received disconnect from 203.0.113.45 port 24348:11: Bye Bye [preauth]
+Jun 18 14:22:18 server sshd[63790]: pam_unix(sshd:session): session opened for user test(uid=0) by (uid=0)
+Jun 18 14:18:42 server sshd[9482]: Accepted publickey for oracle from 203.0.113.45 port 52943 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 13:56:07 server sshd[5658]: Received disconnect from 172.16.0.5 port 58201:11: Bye Bye [preauth]
+Jun 18 14:08:45 server sshd[47428]: Accepted publickey for guest from 10.0.0.12 port 49417 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:13:37 server sshd[84094]: Disconnected from 10.0.0.12 port 21205 [preauth]
+Jun 18 13:57:51 server sshd[38326]: pam_unix(sshd:session): session opened for user postgres(uid=0) by (uid=0)
+Jun 18 14:10:19 server sshd[71151]: Connection closed by authenticating user test 127.0.0.1 port 26454 [preauth]
+Jun 18 14:16:08 server sshd[82096]: Accepted publickey for admin from 192.168.1.55 port 53428 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:08:51 server sshd[94240]: Accepted publickey for user from 192.168.1.55 port 14923 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:02:00 server sshd[55535]: Invalid user user from 10.0.0.12 port 58832
+Jun 18 14:05:28 server sshd[27074]: Failed password for nobody from 192.168.1.55 port 55127 ssh2
+Jun 18 14:20:24 server sshd[14612]: Failed password for guest from 192.168.1.55 port 47813 ssh2
+Jun 18 14:03:34 server sshd[62415]: Failed password for root from 10.0.0.12 port 53934 ssh2
+Jun 18 13:54:00 server sshd[90595]: Accepted publickey for nobody from 192.168.1.55 port 12585 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:22:33 server sshd[46790]: Received disconnect from 172.16.0.5 port 29349:11: Bye Bye [preauth]
+Jun 18 13:53:38 server sshd[33585]: Connection closed by authenticating user guest 203.0.113.45 port 37258 [preauth]
+Jun 18 14:05:14 server sshd[55787]: Disconnected from 10.0.0.12 port 25561 [preauth]
+Jun 18 14:08:34 server sshd[99258]: Connection closed by authenticating user oracle 192.168.1.55 port 32814 [preauth]
+Jun 18 13:59:00 server sshd[81453]: Invalid user postgres from 192.168.1.55 port 42774
+Jun 18 14:19:55 server sshd[58254]: Disconnected from 127.0.0.1 port 19841 [preauth]
+Jun 18 14:13:19 server sshd[63441]: Failed password for nobody from 192.168.1.55 port 50919 ssh2
+Jun 18 14:14:39 server sshd[40662]: Failed password for ubuntu from 10.0.0.12 port 59085 ssh2
+Jun 18 14:23:30 server sshd[33560]: Accepted publickey for root from 203.0.113.45 port 37465 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:12:07 server sshd[23439]: Disconnected from 10.0.0.50 port 10616 [preauth]
+Jun 18 14:05:43 server sshd[68181]: pam_unix(sshd:session): session opened for user test(uid=0) by (uid=0)
+Jun 18 13:59:58 server sshd[91097]: Failed password for nobody from 203.0.113.45 port 17454 ssh2
+Jun 18 14:11:01 server sshd[59078]: Failed password for admin from 10.0.0.12 port 38333 ssh2
+Jun 18 14:08:08 server sshd[28502]: Failed password for postgres from 203.0.113.45 port 27891 ssh2
+Jun 18 14:17:21 server sshd[2900]: Connection closed by authenticating user root 10.0.0.12 port 15181 [preauth]
+Jun 18 13:56:06 server sshd[41320]: Failed password for postgres from 10.0.0.12 port 11260 ssh2
+Jun 18 14:19:41 server sshd[26304]: Failed password for root from 192.168.1.55 port 28967 ssh2
+Jun 18 14:18:53 server sshd[98899]: pam_unix(sshd:session): session opened for user guest(uid=0) by (uid=0)
+Jun 18 14:18:30 server sshd[2100]: Accepted publickey for test from 192.168.1.55 port 64630 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:07:22 server sshd[71425]: Failed password for postgres from 10.0.0.12 port 44113 ssh2
+Jun 18 13:54:04 server sshd[94371]: Invalid user test from 192.168.1.55 port 55488
+Jun 18 14:17:01 server sshd[43682]: Invalid user guest from 10.0.0.50 port 51731
+Jun 18 14:08:15 server sshd[18713]: Accepted publickey for postgres from 192.168.1.55 port 22234 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 13:54:39 server sshd[18354]: Connection closed by authenticating user oracle 192.168.1.55 port 35581 [preauth]
+Jun 18 14:16:41 server sshd[82843]: Received disconnect from 203.0.113.45 port 47262:11: Bye Bye [preauth]
+Jun 18 14:14:54 server sshd[15365]: Accepted publickey for ubuntu from 10.0.0.12 port 42412 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:12:18 server sshd[58575]: Disconnected from 192.168.1.55 port 49998 [preauth]
+Jun 18 13:59:55 server sshd[35881]: Connection closed by authenticating user root 203.0.113.45 port 21697 [preauth]
+Jun 18 14:21:23 server sshd[34635]: Accepted publickey for ubuntu from 10.0.0.50 port 24582 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:13:44 server sshd[42226]: Failed password for user from 192.168.1.55 port 16235 ssh2
+Jun 18 14:12:08 server sshd[39955]: Disconnected from 192.168.1.55 port 63339 [preauth]
+Jun 18 14:13:59 server sshd[54434]: Invalid user ubuntu from 127.0.0.1 port 35123
+Jun 18 14:24:00 server sshd[44351]: Invalid user postgres from 203.0.113.45 port 21799
+Jun 18 14:13:31 server sshd[2564]: Failed password for ubuntu from 192.168.1.55 port 51073 ssh2
+Jun 18 14:06:12 server sshd[25869]: Connection closed by authenticating user admin 192.168.1.55 port 37724 [preauth]
+Jun 18 13:54:53 server sshd[52274]: Connection closed by authenticating user oracle 10.0.0.12 port 21216 [preauth]
+Jun 18 14:04:31 server sshd[10324]: Accepted publickey for ubuntu from 10.0.0.12 port 49085 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:03:46 server sshd[66036]: Disconnected from 10.0.0.12 port 37390 [preauth]
+Jun 18 14:03:11 server sshd[26285]: Accepted publickey for guest from 203.0.113.45 port 38840 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:19:02 server sshd[69665]: Invalid user user from 192.168.1.55 port 62697
+Jun 18 14:17:20 server sshd[52408]: Invalid user test from 192.168.1.55 port 54850
+Jun 18 14:02:45 server sshd[11364]: Failed password for ubuntu from 10.0.0.12 port 53567 ssh2
+Jun 18 14:04:25 server sshd[37284]: Disconnected from 192.168.1.55 port 41898 [preauth]
+Jun 18 14:01:30 server sshd[15780]: Failed password for test from 172.16.0.5 port 11266 ssh2
+Jun 18 14:14:22 server sshd[57390]: Accepted publickey for oracle from 172.16.0.5 port 52092 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:04:23 server sshd[38997]: Received disconnect from 10.0.0.12 port 46503:11: Bye Bye [preauth]
+Jun 18 14:12:29 server sshd[73567]: Failed password for admin from 192.168.1.55 port 43114 ssh2
+Jun 18 14:22:29 server sshd[37316]: Accepted publickey for admin from 192.168.1.55 port 49830 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 13:59:51 server sshd[6101]: Connection closed by authenticating user root 10.0.0.50 port 14602 [preauth]
+Jun 18 14:23:15 server sshd[83417]: Failed password for test from 192.168.1.55 port 61864 ssh2
+Jun 18 14:20:11 server sshd[83534]: Disconnected from 172.16.0.5 port 64265 [preauth]
+Jun 18 14:07:13 server sshd[38752]: Failed password for test from 10.0.0.50 port 31282 ssh2
+Jun 18 14:16:35 server sshd[94399]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+Jun 18 14:02:22 server sshd[79543]: Accepted publickey for user from 172.16.0.5 port 27264 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:00:09 server sshd[62657]: Accepted publickey for nobody from 172.16.0.5 port 60813 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:22:50 server sshd[15948]: Failed password for admin from 192.168.1.55 port 15224 ssh2
+Jun 18 14:03:46 server sshd[72859]: Failed password for ubuntu from 10.0.0.12 port 21727 ssh2
+Jun 18 13:58:07 server sshd[34623]: Accepted publickey for oracle from 192.168.1.55 port 55580 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:11:58 server sshd[96034]: Connection closed by authenticating user oracle 10.0.0.12 port 37597 [preauth]
+Jun 18 14:00:36 server sshd[3870]: Accepted publickey for user from 203.0.113.45 port 20097 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:09:18 server sshd[89915]: Failed password for nobody from 10.0.0.12 port 13035 ssh2
+Jun 18 14:04:07 server sshd[47385]: Received disconnect from 192.168.1.55 port 10140:11: Bye Bye [preauth]
+Jun 18 14:03:35 server sshd[9997]: Accepted publickey for user from 192.168.1.55 port 63764 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:16:07 server sshd[14889]: Accepted publickey for test from 192.168.1.55 port 43709 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:17:03 server sshd[69632]: Disconnected from 192.168.1.55 port 39130 [preauth]
+Jun 18 14:14:09 server sshd[5163]: Failed password for ubuntu from 203.0.113.45 port 33848 ssh2
+Jun 18 14:12:42 server sshd[15583]: Failed password for root from 203.0.113.45 port 12465 ssh2
+Jun 18 14:01:07 server sshd[88416]: Failed password for nobody from 192.168.1.55 port 60130 ssh2
+Jun 18 13:58:10 server sshd[88194]: Accepted publickey for nobody from 203.0.113.45 port 64311 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:14:49 server sshd[63947]: Accepted publickey for nobody from 203.0.113.45 port 24469 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 13:55:22 server sshd[45072]: Failed password for postgres from 127.0.0.1 port 35288 ssh2
+Jun 18 14:05:14 server sshd[21086]: Invalid user ubuntu from 203.0.113.45 port 10561
+Jun 18 13:56:18 server sshd[97707]: Failed password for root from 192.168.1.55 port 37421 ssh2
+Jun 18 14:00:34 server sshd[7116]: Invalid user nobody from 10.0.0.12 port 22433
+Jun 18 14:15:35 server sshd[24326]: Accepted publickey for test from 203.0.113.45 port 63573 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:18:17 server sshd[35796]: Invalid user root from 192.168.1.55 port 36160
+Jun 18 13:58:14 server sshd[90994]: Accepted publickey for postgres from 10.0.0.50 port 28389 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:01:52 server sshd[30385]: pam_unix(sshd:session): session opened for user admin(uid=0) by (uid=0)
+Jun 18 14:03:18 server sshd[70051]: Accepted publickey for ubuntu from 10.0.0.12 port 19274 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:07:08 server sshd[68866]: Invalid user ubuntu from 10.0.0.50 port 26468
+Jun 18 14:04:03 server sshd[11804]: Failed password for user from 10.0.0.50 port 35908 ssh2
+Jun 18 14:05:42 server sshd[97849]: Failed password for guest from 192.168.1.55 port 46595 ssh2
+Jun 18 13:53:51 server sshd[46295]: Received disconnect from 203.0.113.45 port 23701:11: Bye Bye [preauth]
+Jun 18 14:18:08 server sshd[39776]: Invalid user root from 10.0.0.12 port 62621
+Jun 18 13:54:33 server sshd[12423]: Accepted publickey for ubuntu from 172.16.0.5 port 12989 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 13:59:21 server sshd[20752]: pam_unix(sshd:session): session opened for user guest(uid=0) by (uid=0)
+Jun 18 14:03:40 server sshd[26389]: Failed password for test from 10.0.0.12 port 38433 ssh2
+Jun 18 14:16:24 server sshd[82831]: Invalid user postgres from 127.0.0.1 port 46016
+Jun 18 14:08:54 server sshd[3729]: Accepted publickey for test from 192.168.1.55 port 40125 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:12:33 server sshd[68617]: Failed password for oracle from 192.168.1.55 port 42056 ssh2
+Jun 18 14:15:38 server sshd[17534]: pam_unix(sshd:session): session opened for user admin(uid=0) by (uid=0)
+Jun 18 14:20:26 server sshd[33850]: Accepted publickey for test from 10.0.0.12 port 39289 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:02:26 server sshd[5258]: Invalid user ubuntu from 10.0.0.12 port 15097
+Jun 18 13:56:23 server sshd[28243]: Received disconnect from 10.0.0.50 port 27411:11: Bye Bye [preauth]
+Jun 18 14:02:51 server sshd[63847]: Connection closed by authenticating user root 192.168.1.55 port 20957 [preauth]
+Jun 18 14:13:27 server sshd[27301]: Accepted publickey for admin from 203.0.113.45 port 53711 ssh2: RSA SHA256:xxxxxxxxxxxx
+Jun 18 14:05:03 server sshd[68673]: Disconnected from 192.168.1.55 port 60210 [preauth]
+Jun 18 14:12:07 server sshd[70280]: Accepted publickey for admin from 127.0.0.1 port 48251 ssh2: RSA SHA256:xxxxxxxxxxxx

@@ -1,0 +1,3 @@
+# Pas de dépendances externes pour la version de base (Python standard library)
+# Si tu veux ajouter des alertes Slack/Discord plus tard, décommente ci-dessous :
+# requests>=2.28.0
